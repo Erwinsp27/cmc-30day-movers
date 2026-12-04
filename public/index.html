@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>30-Day Movers — Crypto Screener</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <h1>30-Day Movers</h1>
+      <p class="tagline">Which coins moved most in the last 30 days? Price, 24h change, volume &amp; market cap in one feed.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="banner" class="banner" role="status">Loading…</div>
+
+    <section class="controls">
+      <div class="tabs" role="tablist" aria-label="Movers filter">
+        <button class="tab active" data-view="all" role="tab">All</button>
+        <button class="tab" data-view="gainers" role="tab">Top gainers (30d)</button>
+        <button class="tab" data-view="losers" role="tab">Top losers (30d)</button>
+      </div>
+      <input id="search" type="search" placeholder="Search name or symbol…" aria-label="Search coins" />
+    </section>
+
+    <p id="meta" class="meta"></p>
+
+    <div class="table-wrap">
+      <table id="movers">
+        <thead>
+          <tr>
+            <th data-sort="cmc_rank">#</th>
+            <th data-sort="name">Coin</th>
+            <th data-sort="price" class="num">Price</th>
+            <th data-sort="percent_change_24h" class="num">24h %</th>
+            <th data-sort="percent_change_30d" class="num">30d %</th>
+            <th data-sort="volume_24h" class="num">24h volume</th>
+            <th data-sort="market_cap" class="num">Market cap</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="empty" class="empty" hidden>No coins match your search.</p>
+    </div>
+
+    <section class="about">
+      <h2>How this data works</h2>
+      <p id="endpoints"></p>
+      <p>Built for the “Build with CMC: API Hackathon, Round 2”, Data and Visualisation track.
+      Market data is shown for information only — not financial advice.</p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <small>30-Day Movers · Data: CoinMarketCap API · Not affiliated with CoinMarketCap.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

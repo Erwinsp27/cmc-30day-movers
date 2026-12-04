@@ -1,0 +1,30 @@
+{
+  "endpoint": "GET /v1/cryptocurrency/listings/latest",
+  "params": {
+    "start": 1,
+    "limit": 5,
+    "convert": "USD"
+  },
+  "httpStatus": 200,
+  "status": {
+    "timestamp": "2026-12-04T08:36:01.766Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 106,
+    "credit_count": 1,
+    "total_count": 7758,
+    "notice": null
+  },
+  "sampleCoin": {
+    "cmc_rank": 1,
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "price": 51312.38925920956,
+    "percent_change_24h": -8.265272565312,
+    "percent_change_30d": -34.479252297682,
+    "volume_24h": 139439047352.1543,
+    "market_cap": 1032401423466.1019,
+    "last_updated": "2026-12-04T08:35:57.044Z"
+  },
+  "fetchedAt": "2026-12-04T08:36:01.766Z"
+}
